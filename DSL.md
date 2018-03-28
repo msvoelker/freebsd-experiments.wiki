@@ -6,8 +6,35 @@ FreeBSD is able to connect to the internet via DSL. It does this with the _ppp_ 
 
 In my configuration I used a FreeBSD 12.0-CURRENT, a Draytek Vigor 130, and Deutsche Telekom as FreeBSD Host, DSL Modem, and ISP, respectively.
 
-![connection](https://github.com/msvoelker/freebsd-experiments/blob/master/dsl/wiki/connection.png)
+[[/dsl/connection.png|connection]]
 
 I configured the modem in bridge mode, such that it only passes through the data. It does not initiate the PPP connection to the ISP. This is the job of FreeBSD. Therefore, it is not necessary to enter the login data from the ISP on the modem.
 
 To let FreeBSD initiate the PPP connection, the _ppp_ program needs to be configured. This is done by the /etc/ppp/ppp.conf configuration file. The content of my ppp.conf file looks like this...
+
+
+```
+default:
+  set log Phase tun command ipcp ipv6cp # you can add more detailed logging if you wish
+  set ifaddr 10.0.0.1/0 10.0.0.2/0
+
+vdsl:
+  set device PPPoE:igb2
+  set authname XXX
+  set authkey XXX
+  set MTU 1492
+  set MRU 1492
+  set dial
+  set login
+  set echoperiod 30
+  add default HISADDR
+  add default HISADDR6
+  disable lqr           # telekom rejects it
+  disable acfcomp       # telekom rejects it
+  enable echo
+  shell ifconfig tun0 inet6 accept_rtadv
+```
+
+`set ifaddr 10.0.0.1/0 10.0.0.2/0` - this configures ppp to use 10.0.0.1 as local and 10.0.0.2 as peer address. This are dummy addresses. The ISP will tell the FreeBSD Host which IP address it has to use.
+
+The XXX after `set authname` and `set authkey` needs to be replaced with the actual username and password you got from your ISP.
