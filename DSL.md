@@ -10,6 +10,8 @@ In my configuration I used a FreeBSD 12.0-CURRENT, a Draytek Vigor 130, and Deut
 
 I configured the modem in bridge mode, such that it only passes through the data. It does not initiate the PPP connection to the ISP. This is the job of FreeBSD. Therefore, it is not necessary to enter login data from the ISP on the modem.
 
+## _ppp_ configuration
+
 To let FreeBSD initiate the PPP connection, the _ppp_ program needs to be configured. This is done by the /etc/ppp/ppp.conf configuration file. The content of my ppp.conf file looks like this.
 
 ```
@@ -43,3 +45,39 @@ The XXX after `set authname` and `set authkey` needs to be replaced with the act
 `enable echo` - this configures _ppp_ to periodically send echo requests to the ISP router. I recommend to enable it, because otherwise FreeBSD will not notice if the ISP router lost the PPP connection.
 
 `shell ifconfig tun0 inet6 accept_rtadv` - this configures _ppp_ to execute a shell command that accepts IPv6 router advertisements on tun0 interface in order to use IPv6 Stateless Autoconfiguration.
+
+To let _ppp_ automatically initiate a connection after FreeBSD started, some more configuration in /etc/rc.conf is needed. My rc.conf contains the following lines.
+
+```
+ipv6_enable="YES"
+ipv6_network_interfaces="tun0 lo0"
+
+ppp_enable="YES"
+ppp_mode="ddial"
+ppp_nat="YES"
+ppp_profile="vdsl"
+```
+
+`ipv6_enable="YES"` - enables IPv6 ...
+
+`ipv6_network_interfaces="tun0 lo0"` - ... on interfaces tun0 and lo0.
+
+`ppp_profile="vdsl"` - configures _ppp_ to use the _vdsl_ profile (specified in /etc/ppp/ppp.conf).
+
+With this configuration, _ppp_ creates the tunnel interface tun0 and connects to the router of my ISP. After that, FreeBSD is connected to the internet and `ifconfig` shows the following.
+
+```
+tun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> metric 0 mtu 1492
+	options=80000<LINKSTATE>
+	inet6 _MY_IPv6_ADDR_ prefixlen 64 autoconf 
+	inet6 fe80::20d:b9ff:fe42:7638%tun0 prefixlen 64 scopeid 0x5 
+	inet _MY_IPv4_ADDR_ --> 217.0.117.227  netmask 0xffffffff 
+	nd6 options=23<PERFORMNUD,ACCEPT_RTADV,AUTO_LINKLOCAL>
+	groups: tun 
+	Opened by PID 473
+```
+
+## Purpose of tunnel interface
+
+## PPP packet flow
+
