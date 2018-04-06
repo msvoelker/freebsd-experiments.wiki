@@ -81,7 +81,22 @@ tun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> metric 0 mtu 1492
 
 _ppp_ creates a tunnel interface tun0 to hide the PPP complexity. tun0 can be used as a regular IP interface. However, if FreeBSD sends a packet to tun0, it adds the PPP layer and then forwards it over igb2 (which is my physical interface) towards the ISP router.
 
-[[/dsl/tunnel.svg|tunnel]]
+[[/dsl/tunnel.png|tunnel]]
 
 ## PPP packet flow
 
+In order to open a PPP connection, some parameters need to be negotiated. It starts with the PPP over Ethernet Discovery protocol (PPPoED). FreeBSD broadcasts a Active Discovery Initiation over igb2 to find a PPP partner. If the ISPs router is in the right mood, it replies with an Active Discovery Offer. The next diagram shows the PPPoED packet flow.
+
+[[/dsl/packet flow - pppoed.png|pppoed]]
+
+Now, after the PPP partner have found each other, the negotiation starts. It starts with the PPP Link Control Protocol (LCP). FreeBSD and the ISP router both send a Configuration Request. In this request the peers lists the features they like to use. If the other site accepts all features, it replies with a Configuration Ack. After that my FreeBSD periodically sends every 30 seconds an Echo Request. Most of the time the ISP router replies with an Echo Reply. The next diagram shows the PPP LCP packet flow.
+
+[[/dsl/packet flow - ppp lcp.png|lcp]]
+
+The general PPP features are now negotiated. The next steps are authentication via Password Authentication Protocol (PAP) and the negotiation of specific parameters for each upper layer protocol. In my configuration these protocols are IPv4 (via IPCP) and IPv6 (via IPV6CP). FreeBSD also tries to use CCP, but my ISP rejects this protocol. Among other things the following diagram shows how the IPv4 addresses are negotiated.
+
+[[/dsl/packet flow - ppp.png|ppp]]
+
+Thats it. Now, the PPP connection is up and running. In my case, this means my FreeBSD machine is online. If, one day, I shut down the FreeBSD machine, the PPP connection will be closed. For this, FreeBSD sends a Terminate Request for each used control protocol (IPCP, IPV6CP, and LCP).
+
+[[/dsl/packet flow - ppp terminate.png|terminate]]
