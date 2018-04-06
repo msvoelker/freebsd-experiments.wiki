@@ -14,7 +14,7 @@
     </font-face>
   </defs>
   <metadata> Produced by OmniGraffle 7.7.1 
-    <dc:date>2018-04-06 09:30:47 +0000</dc:date>
+    <dc:date>2018-04-06 14:04:30 +0000</dc:date>
   </metadata>
   <g id="Canvas_1" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
     <title>Canvas 1</title>
@@ -22,120 +22,120 @@
     <g id="Canvas_1: Flow">
       <title>Flow</title>
       <g id="Line_26">
-        <line x1="1007" y1="271.4398" x2="413.74516" y2="287.91496" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-      </g>
-      <g id="Graphic_25">
-        <text transform="translate(609.3044 222.78912) rotate(-1.590742)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="61.316" y="15">PPP LCP</tspan>
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".268" y="33.448">Configuration Reject, ID: 3</tspan>
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="6.484" y="51.895996">Async Control Char Map</tspan>
-        </text>
-      </g>
-      <g id="Line_35">
         <line x1="403.5" y1="199.5" x2="996.7548" y2="215.97517" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_34">
+      <g id="Graphic_25">
         <text transform="translate(418.3432 140.2172) rotate(1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="255.316" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="187.148" y="33.448">Configuration Request, ID: 3</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".436" y="51.895996">Proto. Field Compression, Async Control Char Map, Max Recv Unit, Magic Num.</tspan>
         </text>
       </g>
-      <g id="Line_41">
+      <g id="Line_24">
         <line x1="1007" y1="343.4398" x2="413.74516" y2="359.91496" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_40">
+      <g id="Graphic_23">
         <text transform="translate(542.83 296.63517) rotate(-1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="127.816" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="50.752" y="33.448">Configuration Request, ID: 242</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".024" y="51.895996">Max Recv Unit, Auth Proto: PAP, Magic Num.</tspan>
         </text>
       </g>
-      <g id="Line_45">
+      <g id="Line_22">
         <line x1="403.5" y1="420.05304" x2="996.7548" y2="436.5282" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_44">
+      <g id="Graphic_21">
         <text transform="translate(611.7005 383.3706) rotate(1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="61.316" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".404" y="33.448">Configuration Ack, ID: 242</tspan>
         </text>
       </g>
-      <g id="Line_47">
+      <g id="Line_20">
         <line x1="403.5" y1="504" x2="996.7548" y2="520.4752" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_46">
+      <g id="Graphic_19">
         <text transform="translate(510.80756 447.285) rotate(1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="162.816" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="94.648" y="33.448">Configuration Request, ID: 4</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".4" y="51.895996">Proto. Field Compression, Max Recv Unit, Magic Num.</tspan>
         </text>
       </g>
-      <g id="Line_49">
+      <g id="Line_18">
         <line x1="1007" y1="578.4398" x2="413.74516" y2="594.91496" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_48">
+      <g id="Graphic_17">
         <text transform="translate(618.7791 546.75664) rotate(-1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="52.316" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".3" y="33.448">Configuration Ack, ID: 4</tspan>
         </text>
       </g>
-      <g id="Line_51">
+      <g id="Line_16">
         <line x1="403.5" y1="654" x2="996.7548" y2="670.4752" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_50">
+      <g id="Graphic_15">
         <text transform="translate(655.77334 618.5415) rotate(1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="17.316" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".268" y="33.448">Echo Request</tspan>
         </text>
       </g>
-      <g id="Line_53">
+      <g id="Line_14">
         <line x1="1007" y1="711.4398" x2="413.74516" y2="727.915" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_52">
+      <g id="Graphic_13">
         <text transform="translate(663.2619 678.5213) rotate(-1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="7.816" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".256" y="33.448">Echo Reply</tspan>
         </text>
       </g>
-      <g id="Line_57">
+      <g id="Line_12">
         <line x1="403.5" y1="802.8208" x2="996.7548" y2="819.296" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_56">
+      <g id="Graphic_11">
         <text transform="translate(655.77334 767.3623) rotate(1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="17.316" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".268" y="33.448">Echo Request</tspan>
         </text>
       </g>
-      <g id="Line_55">
+      <g id="Line_10">
         <line x1="1007" y1="860.2606" x2="413.74516" y2="876.7358" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
       </g>
-      <g id="Graphic_54">
+      <g id="Graphic_9">
         <text transform="translate(663.2619 827.3421) rotate(-1.590742)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="7.816" y="15">PPP LCP</tspan>
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".256" y="33.448">Echo Reply</tspan>
         </text>
       </g>
+      <g id="Line_28">
+        <line x1="1007" y1="275.4398" x2="413.74516" y2="291.91496" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_27">
+        <text transform="translate(609.3044 226.78912) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="61.316" y="15">PPP LCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".268" y="33.448">Configuration Reject, ID: 3</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="6.484" y="51.895996">Async Control Char Map</tspan>
+        </text>
+      </g>
     </g>
     <g id="Canvas_1: Devices">
       <title>Devices</title>
-      <g id="Graphic_3">
+      <g id="Graphic_6">
         <path d="M 283 134.75246 L 391.5 134.75246 C 398.1274 134.75246 403.5 140.12504 403.5 146.75246 L 403.5 909.1734 C 403.5 915.8008 398.1274 921.1734 391.5 921.1734 L 283 921.1734 C 276.37258 921.1734 271 915.8008 271 909.1734 L 271 146.75246 C 271 140.12504 276.37258 134.75246 283 134.75246 Z" fill="#4040ff"/>
         <path d="M 283 134.75246 L 391.5 134.75246 C 398.1274 134.75246 403.5 140.12504 403.5 146.75246 L 403.5 909.1734 C 403.5 915.8008 398.1274 921.1734 391.5 921.1734 L 283 921.1734 C 276.37258 921.1734 271 915.8008 271 909.1734 L 271 146.75246 C 271 140.12504 276.37258 134.75246 283 134.75246 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
         <text transform="translate(276 518.73894)" fill="white">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="29.25" y="15">FreeBSD</tspan>
         </text>
       </g>
-      <g id="Graphic_24">
+      <g id="Graphic_5">
         <path d="M 1019.349 134.75246 L 1127.849 134.75246 C 1134.4764 134.75246 1139.849 140.12504 1139.849 146.75246 L 1139.849 909.1734 C 1139.849 915.8008 1134.4764 921.1734 1127.849 921.1734 L 1019.349 921.1734 C 1012.7216 921.1734 1007.349 915.8008 1007.349 909.1734 L 1007.349 146.75246 C 1007.349 140.12504 1012.7216 134.75246 1019.349 134.75246 Z" fill="#4040ff"/>
         <path d="M 1019.349 134.75246 L 1127.849 134.75246 C 1134.4764 134.75246 1139.849 140.12504 1139.849 146.75246 L 1139.849 909.1734 C 1139.849 915.8008 1134.4764 921.1734 1127.849 921.1734 L 1019.349 921.1734 C 1012.7216 921.1734 1007.349 915.8008 1007.349 909.1734 L 1007.349 146.75246 C 1007.349 140.12504 1012.7216 134.75246 1019.349 134.75246 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
         <text transform="translate(1012.349 518.73894)" fill="white">
           <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="22.586" y="15">ISP Router</tspan>
         </text>
       </g>
-      <g id="Line_58">
+      <g id="Line_4">
         <line x1="702.5" y1="728" x2="702.5" y2="762.1734" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
       </g>
-      <g id="Line_59">
+      <g id="Line_3">
         <line x1="702.5" y1="887" x2="702.5" y2="921.1734" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.0,4.0" stroke-width="1"/>
       </g>
     </g>
