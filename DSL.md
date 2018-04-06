@@ -38,7 +38,7 @@ vdsl:
 
 `set ifaddr 10.0.0.1/0 10.0.0.2/0` - this configures ppp to use 10.0.0.1 as local and 10.0.0.2 as peer address. These are dummy addresses. During negotiation, the ISP will tell the FreeBSD Host which IP address it has to use.
 
-`set device PPPoE:igb2` - this configures _ppp_ to initiate a PPPoE connection over the interface igb2.
+`set device PPPoE:igb2` - this configures _ppp_ to initiate a PPPoE connection via the ethernet interface igb2.
 
 The XXX after `set authname` and `set authkey` needs to be replaced with the actual username and password you got from your ISP.
 
@@ -46,7 +46,7 @@ The XXX after `set authname` and `set authkey` needs to be replaced with the act
 
 `shell ifconfig tun0 inet6 accept_rtadv` - this configures _ppp_ to execute a shell command that accepts IPv6 router advertisements on tun0 interface in order to use IPv6 Stateless Autoconfiguration.
 
-To let _ppp_ automatically initiate a connection after FreeBSD started, some more configuration in /etc/rc.conf is needed. My rc.conf contains the following lines.
+To let _ppp_ automatically initiate a connection after FreeBSD has started, some more configuration in /etc/rc.conf is needed. My rc.conf contains the following lines.
 
 ```
 ipv6_enable="YES"
@@ -79,17 +79,17 @@ tun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> metric 0 mtu 1492
 
 ## Purpose of tunnel interface
 
-_ppp_ creates a tunnel interface tun0 to hide the PPP complexity. tun0 can be used as a regular IP interface. However, if FreeBSD sends a packet to tun0, it adds the PPP layer and then forwards it over igb2 (which is my physical interface) towards the ISP router.
+_ppp_ creates a tunnel interface tun0 to hide the PPP complexity. tun0 can be used as a regular IP interface. However, if FreeBSD sends a packet to tun0, it adds the PPP layer and then forwards it via igb2 (which is my physical interface) towards the ISP router.
 
 [[/dsl/tunnel.png|tunnel]]
 
 ## PPP packet flow
 
-In order to open a PPP connection, some parameters need to be negotiated. It starts with the PPP over Ethernet Discovery protocol (PPPoED). FreeBSD broadcasts a Active Discovery Initiation over igb2 to find a PPP partner. If the ISPs router is in the right mood, it replies with an Active Discovery Offer. The next diagram shows the PPPoED packet flow.
+In order to open a PPP connection, some parameters need to be negotiated. It starts with the PPP over Ethernet Discovery protocol (PPPoED). FreeBSD broadcasts a Active Discovery Initiation via igb2 to find a PPP partner. If the ISPs router is in the right mood, it replies with an Active Discovery Offer. The following diagram shows the PPPoED packet flow.
 
 [[/dsl/packet flow - pppoed.png|pppoed]]
 
-Now, after the PPP partner have found each other, the negotiation starts. It starts with the PPP Link Control Protocol (LCP). FreeBSD and the ISP router both send a Configuration Request. In this request the peers lists the features they like to use. If the other site accepts all features, it replies with a Configuration Ack. After that my FreeBSD periodically sends every 30 seconds an Echo Request. Most of the time the ISP router replies with an Echo Reply. The next diagram shows the PPP LCP packet flow.
+Now, after the PPP partners have found each other, the negotiation starts. It starts with the PPP Link Control Protocol (LCP). FreeBSD and the ISP router both send a Configuration Request. In this request the peers list the features they like to use. If the other site accepts all features, it replies with a Configuration Ack. After that, my FreeBSD periodically sends every 30 seconds an Echo Request. If the PPP connection on the ISP router is still active, the router replies with an Echo Reply. The following diagram shows the PPP LCP packet flow.
 
 [[/dsl/packet flow - ppp lcp.png|lcp]]
 
@@ -97,6 +97,6 @@ The general PPP features are now negotiated. The next steps are authentication v
 
 [[/dsl/packet flow - ppp.png|ppp]]
 
-Thats it. Now, the PPP connection is up and running. In my case, this means my FreeBSD machine is online. If, one day, I shut down the FreeBSD machine, the PPP connection will be closed. For this, FreeBSD sends a Terminate Request for each used control protocol (IPCP, IPV6CP, and LCP).
+That's it. Now, the PPP connection is up and running. In my case, this means my FreeBSD machine is online. If, one day, I shut down the FreeBSD machine, the PPP connection will be closed. For this, FreeBSD sends a Terminate Request for each used control protocol (IPCP, IPV6CP, and LCP).
 
 [[/dsl/packet flow - ppp terminate.png|terminate]]
