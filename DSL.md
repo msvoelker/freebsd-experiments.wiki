@@ -79,5 +79,9 @@ tun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> metric 0 mtu 1492
 
 ## Purpose of tunnel interface
 
+_ppp_ creates a tunnel interface tun0 to hide the PPP complexity. tun0 can be used as a regular IP interface. However, if FreeBSD sends a packet to tun0, it adds the PPP layer and then forwards it over igb2 (which is my physical interface) towards the ISP router.
+
+[[/dsl/tunnel.svg|tunnel]]
+
 ## PPP packet flow
 
