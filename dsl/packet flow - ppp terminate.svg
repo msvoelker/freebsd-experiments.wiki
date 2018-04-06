@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="270 157 871 480" width="871" height="480">
+  <defs>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.7.1 
+    <dc:date>2018-04-06 12:09:13 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Canvas 1</title>
+    <rect fill="white" x="270" y="157" width="871" height="480"/>
+    <g id="Canvas_1: Flow">
+      <title>Flow</title>
+      <g id="Line_18">
+        <line x1="403.5" y1="199.5" x2="996.7548" y2="215.97517" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_17">
+        <text transform="translate(618.2878 163.00047) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="52.008" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".12" y="33.448">Terminate Request, ID: 4</tspan>
+        </text>
+      </g>
+      <g id="Line_16">
+        <line x1="1007" y1="266" x2="413.74516" y2="282.47517" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_15">
+        <text transform="translate(632.2739 233.9421) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="36.008" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".272" y="33.448">Terminate Ack, ID: 4</tspan>
+        </text>
+      </g>
+      <g id="Line_14">
+        <line x1="403.5" y1="332.5" x2="996.7548" y2="348.97517" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_13">
+        <text transform="translate(618.198 295.99798) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="42.672" y="15">PPP IPV6CP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".12" y="33.448">Terminate Request, ID: 2</tspan>
+        </text>
+      </g>
+      <g id="Line_12">
+        <line x1="1007" y1="399" x2="413.74516" y2="415.47517" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_11">
+        <text transform="translate(632.2739 366.9421) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="26.672" y="15">PPP IPV6CP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".272" y="33.448">Terminate Ack, ID: 2</tspan>
+        </text>
+      </g>
+      <g id="Line_10">
+        <line x1="403.5" y1="464.72914" x2="996.7548" y2="481.2043" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_9">
+        <text transform="translate(618.2878 428.2296) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="54.816" y="15">PPP LCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".12" y="33.448">Terminate Request, ID: 3</tspan>
+        </text>
+      </g>
+      <g id="Line_8">
+        <line x1="1007" y1="530.4583" x2="413.74516" y2="546.93346" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_7">
+        <text transform="translate(632.2739 498.4004) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="38.816" y="15">PPP LCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".272" y="33.448">Terminate Ack, ID: 3</tspan>
+        </text>
+      </g>
+      <g id="Line_6">
+        <line x1="403.5" y1="596.1874" x2="996.7548" y2="612.6626" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_5">
+        <text transform="translate(609.2913 559.43806) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="66.336" y="15">PPPoED</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".4" y="33.448">Active Discovery Terminate</tspan>
+        </text>
+      </g>
+    </g>
+    <g id="Canvas_1: Devices">
+      <title>Devices</title>
+      <g id="Graphic_4">
+        <path d="M 283 157.81162 L 391.5 157.81162 C 398.1274 157.81162 403.5 163.1842 403.5 169.81162 L 403.5 624 C 403.5 630.6274 398.1274 636 391.5 636 L 283 636 C 276.37258 636 271 630.6274 271 624 L 271 169.81162 C 271 163.1842 276.37258 157.81162 283 157.81162 Z" fill="#4040ff"/>
+        <path d="M 283 157.81162 L 391.5 157.81162 C 398.1274 157.81162 403.5 163.1842 403.5 169.81162 L 403.5 624 C 403.5 630.6274 398.1274 636 391.5 636 L 283 636 C 276.37258 636 271 630.6274 271 624 L 271 169.81162 C 271 163.1842 276.37258 157.81162 283 157.81162 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(276 387.6818)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="29.25" y="15">FreeBSD</tspan>
+        </text>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 1019.349 157.81162 L 1127.849 157.81162 C 1134.4764 157.81162 1139.849 163.1842 1139.849 169.81162 L 1139.849 624 C 1139.849 630.6274 1134.4764 636 1127.849 636 L 1019.349 636 C 1012.7216 636 1007.349 630.6274 1007.349 624 L 1007.349 169.81162 C 1007.349 163.1842 1012.7216 157.81162 1019.349 157.81162 Z" fill="#4040ff"/>
+        <path d="M 1019.349 157.81162 L 1127.849 157.81162 C 1134.4764 157.81162 1139.849 163.1842 1139.849 169.81162 L 1139.849 624 C 1139.849 630.6274 1134.4764 636 1127.849 636 L 1019.349 636 C 1012.7216 636 1007.349 630.6274 1007.349 624 L 1007.349 169.81162 C 1007.349 163.1842 1012.7216 157.81162 1019.349 157.81162 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1012.349 387.6818)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="22.586" y="15">ISP Router</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

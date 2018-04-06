@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="270 157 871 298" width="871" height="298">
+  <defs>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledBall_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 8 8" markerWidth="8" markerHeight="8" color="black">
+      <g>
+        <circle cx="2.9999986" cy="0" r="2.99999734868332" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.7.1 
+    <dc:date>2018-04-06 09:06:38 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Canvas 1</title>
+    <rect fill="white" x="270" y="157" width="871" height="298"/>
+    <g id="Canvas_1: Flow">
+      <title>Flow</title>
+      <g id="Line_26">
+        <line x1="1007" y1="271.4398" x2="413.74516" y2="287.91496" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_25">
+        <text transform="translate(624.77676 239.59008) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="48.836" y="15">PPPoED</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".068" y="33.448">Active Discovery Offer</tspan>
+        </text>
+      </g>
+      <g id="Line_35">
+        <line x1="403.5" y1="199.5" x2="1000.1535" y2="216.06956" marker-end="url(#FilledBall_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_34">
+        <text transform="translate(614.28934 162.88943) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="61.336" y="15">PPPoED</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="33.448">Active Discovery Initiation</tspan>
+        </text>
+      </g>
+      <g id="Line_37">
+        <line x1="403.5" y1="343.37958" x2="996.7548" y2="359.85475" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_36">
+        <text transform="translate(614.28934 306.769) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="61.336" y="15">PPPoED</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".44" y="33.448">Active Discovery Request</tspan>
+        </text>
+      </g>
+      <g id="Line_39">
+        <line x1="1007" y1="415.31936" x2="413.74516" y2="431.79454" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_38">
+        <text transform="translate(568.79834 385.0242) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="104.836" y="15">PPPoED</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".38" y="33.448">Active Discovery Session-confimation</tspan>
+        </text>
+      </g>
+    </g>
+    <g id="Canvas_1: Devices">
+      <title>Devices</title>
+      <g id="Graphic_3">
+        <path d="M 283 183.5 L 391.5 183.5 C 398.1274 183.5 403.5 188.87258 403.5 195.5 L 403.5 442.5 C 403.5 449.1274 398.1274 454.5 391.5 454.5 L 283 454.5 C 276.37258 454.5 271 449.1274 271 442.5 L 271 195.5 C 271 188.87258 276.37258 183.5 283 183.5 Z" fill="#4040ff"/>
+        <path d="M 283 183.5 L 391.5 183.5 C 398.1274 183.5 403.5 188.87258 403.5 195.5 L 403.5 442.5 C 403.5 449.1274 398.1274 454.5 391.5 454.5 L 283 454.5 C 276.37258 454.5 271 449.1274 271 442.5 L 271 195.5 C 271 188.87258 276.37258 183.5 283 183.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(276 309.776)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="29.25" y="15">FreeBSD</tspan>
+        </text>
+      </g>
+      <g id="Graphic_24">
+        <path d="M 1019.349 183.5 L 1127.849 183.5 C 1134.4764 183.5 1139.849 188.87258 1139.849 195.5 L 1139.849 442.5 C 1139.849 449.1274 1134.4764 454.5 1127.849 454.5 L 1019.349 454.5 C 1012.7216 454.5 1007.349 449.1274 1007.349 442.5 L 1007.349 195.5 C 1007.349 188.87258 1012.7216 183.5 1019.349 183.5 Z" fill="#4040ff"/>
+        <path d="M 1019.349 183.5 L 1127.849 183.5 C 1134.4764 183.5 1139.849 188.87258 1139.849 195.5 L 1139.849 442.5 C 1139.849 449.1274 1134.4764 454.5 1127.849 454.5 L 1019.349 454.5 C 1012.7216 454.5 1007.349 449.1274 1007.349 442.5 L 1007.349 195.5 C 1007.349 188.87258 1012.7216 183.5 1019.349 183.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1012.349 309.776)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="22.586" y="15">ISP Router</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

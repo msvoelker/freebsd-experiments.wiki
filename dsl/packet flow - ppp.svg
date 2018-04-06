@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="270 134 871 1198" width="871" height="1198">
+  <defs>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.7.1 
+    <dc:date>2018-04-06 11:57:01 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Canvas 1</title>
+    <rect fill="white" x="270" y="134" width="871" height="1198"/>
+    <g id="Canvas_1: Flow">
+      <title>Flow</title>
+      <g id="Line_26">
+        <line x1="1007" y1="271.4398" x2="413.74516" y2="287.91496" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_25">
+        <text transform="translate(622.2777 239.65948) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="49.264" y="15">PPP PAP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".048" y="33.448">Authenticate Ack, ID: 3</tspan>
+        </text>
+      </g>
+      <g id="Line_35">
+        <line x1="403.5" y1="199.5" x2="996.7548" y2="215.97517" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_34">
+        <text transform="translate(515.3058 142.90994) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="158.764" y="15">PPP PAP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="93.396" y="33.448">Authenticate Request, ID: 3</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".14" y="51.895996">Peer-ID: 12345678@t-online.de, Password: 87654321</tspan>
+        </text>
+      </g>
+      <g id="Line_45">
+        <line x1="403.5" y1="343.37958" x2="996.7548" y2="359.85475" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_44">
+        <text transform="translate(604.7032 306.5028) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="66.988" y="15">PPP CCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".148" y="33.448">Configuration Request, ID: 1</tspan>
+        </text>
+      </g>
+      <g id="Line_49">
+        <line x1="1007" y1="415.31936" x2="413.74516" y2="431.79454" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_48">
+        <text transform="translate(618.3009 366.41885) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="52.316" y="15">PPP LCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="5.044" y="33.448">Protocol Reject, ID: 65</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".316" y="51.895996">Rejected Protocol: CCP</tspan>
+        </text>
+      </g>
+      <g id="Line_51">
+        <line x1="403.5" y1="487.25915" x2="996.7548" y2="503.7343" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_50">
+        <text transform="translate(540.2962 431.3631) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="130.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="65.148" y="33.448">Configuration Request, ID: 1</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".38" y="51.895996">IP Address: 10.0.0.1, IP Compression Protocol</tspan>
+        </text>
+      </g>
+      <g id="Line_53">
+        <line x1="1007" y1="559.19894" x2="413.74516" y2="575.6741" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_52">
+        <text transform="translate(609.3044 510.5483) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="58.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".268" y="33.448">Configuration Reject, ID: 1</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="5.156" y="51.895996">IP Compression Protocol</tspan>
+        </text>
+      </g>
+      <g id="Line_55">
+        <line x1="1007" y1="633.75325" x2="413.74516" y2="650.2284" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_54">
+        <text transform="translate(593.31056 585.54674) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="74.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".252" y="33.448">Configuration Request, ID: 231</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="15.932" y="51.895996">IP Address: 217.0.117.227</tspan>
+        </text>
+      </g>
+      <g id="Line_63">
+        <line x1="403.5" y1="708.3076" x2="996.7548" y2="724.7827" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_62">
+        <text transform="translate(611.7903 671.6276) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="58.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".404" y="33.448">Configuration Ack, ID: 231</tspan>
+        </text>
+      </g>
+      <g id="Line_65">
+        <line x1="403.5" y1="782.8619" x2="996.7548" y2="799.33705" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_64">
+        <text transform="translate(605.27114 728.7702) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="65.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".148" y="33.448">Configuration Request, ID: 2</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="29.172" y="51.895996">IP Address: 10.0.0.1</tspan>
+        </text>
+      </g>
+      <g id="Line_71">
+        <line x1="1007" y1="854.3194" x2="413.74516" y2="870.7945" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_70">
+        <text transform="translate(587.3129 806.2794) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="80.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="30.708" y="33.448">Configuration Nak, ID: 2</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".044" y="51.895996">IP Address: MY_IPv4_ADDRESS</tspan>
+        </text>
+      </g>
+      <g id="Line_69">
+        <line x1="403.5" y1="926.2592" x2="996.7548" y2="942.7343" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_68">
+        <text transform="translate(590.2769 871.7511) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="80.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="15.148" y="33.448">Configuration Request, ID: 3</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".044" y="51.895996">IP Address: MY_IPv4_ADDRESS</tspan>
+        </text>
+      </g>
+      <g id="Line_67">
+        <line x1="1007" y1="998.1989" x2="413.74516" y2="1014.6741" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_66">
+        <text transform="translate(618.7791 966.5158) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="49.508" y="15">PPP IPCP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".3" y="33.448">Configuration Ack, ID: 3</tspan>
+        </text>
+      </g>
+      <g id="Line_79">
+        <line x1="403.5" y1="1072.2592" x2="996.7548" y2="1088.7343" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_78">
+        <text transform="translate(556.7898 1016.8211) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="104.672" y="15">PPP IPV6CP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="48.648" y="33.448">Configuration Request, ID: 1</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".296" y="51.895996">Interface Identifier: 02:0d:b9:ff:fe:42:76:38</tspan>
+        </text>
+      </g>
+      <g id="Line_77">
+        <line x1="1007" y1="1144.199" x2="413.74516" y2="1160.6741" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_76">
+        <text transform="translate(618.7791 1112.5158) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="40.172" y="15">PPP IPV6CP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".3" y="33.448">Configuration Ack, ID: 1</tspan>
+        </text>
+      </g>
+      <g id="Line_75">
+        <line x1="1007" y1="1218.7533" x2="413.74516" y2="1235.2284" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_74">
+        <text transform="translate(548.3279 1171.796) rotate(-1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="110.172" y="15">PPP IPV6CP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="45.252" y="33.448">Configuration Request, ID: 139</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".18" y="51.895996">Interface Identifier: 00:90:1a:00:01:a4:61:51</tspan>
+        </text>
+      </g>
+      <g id="Line_73">
+        <line x1="403.5" y1="1293.3076" x2="996.7548" y2="1309.7827" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_72">
+        <text transform="translate(611.7903 1256.6276) rotate(1.590742)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="49.172" y="15">PPP IPV6CP</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".404" y="33.448">Configuration Ack, ID: 139</tspan>
+        </text>
+      </g>
+    </g>
+    <g id="Canvas_1: Devices">
+      <title>Devices</title>
+      <g id="Graphic_3">
+        <path d="M 283 134.75246 L 391.5 134.75246 C 398.1274 134.75246 403.5 140.12504 403.5 146.75246 L 403.5 1318.5 C 403.5 1325.1274 398.1274 1330.5 391.5 1330.5 L 283 1330.5 C 276.37258 1330.5 271 1325.1274 271 1318.5 L 271 146.75246 C 271 140.12504 276.37258 134.75246 283 134.75246 Z" fill="#4040ff"/>
+        <path d="M 283 134.75246 L 391.5 134.75246 C 398.1274 134.75246 403.5 140.12504 403.5 146.75246 L 403.5 1318.5 C 403.5 1325.1274 398.1274 1330.5 391.5 1330.5 L 283 1330.5 C 276.37258 1330.5 271 1325.1274 271 1318.5 L 271 146.75246 C 271 140.12504 276.37258 134.75246 283 134.75246 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(276 723.4022)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="29.25" y="15">FreeBSD</tspan>
+        </text>
+      </g>
+      <g id="Graphic_24">
+        <path d="M 1019.349 134.75246 L 1127.849 134.75246 C 1134.4764 134.75246 1139.849 140.12504 1139.849 146.75246 L 1139.849 1318.5 C 1139.849 1325.1274 1134.4764 1330.5 1127.849 1330.5 L 1019.349 1330.5 C 1012.7216 1330.5 1007.349 1325.1274 1007.349 1318.5 L 1007.349 146.75246 C 1007.349 140.12504 1012.7216 134.75246 1019.349 134.75246 Z" fill="#4040ff"/>
+        <path d="M 1019.349 134.75246 L 1127.849 134.75246 C 1134.4764 134.75246 1139.849 140.12504 1139.849 146.75246 L 1139.849 1318.5 C 1139.849 1325.1274 1134.4764 1330.5 1127.849 1330.5 L 1019.349 1330.5 C 1012.7216 1330.5 1007.349 1325.1274 1007.349 1318.5 L 1007.349 146.75246 C 1007.349 140.12504 1012.7216 134.75246 1019.349 134.75246 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(1012.349 723.4022)" fill="white">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="white" x="22.586" y="15">ISP Router</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>
